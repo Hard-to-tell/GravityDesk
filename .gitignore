@@ -1,0 +1,10 @@
+node_modules/
+out/
+release/
+coverage/
+.vite/
+*.log
+work/
+native/bin/
+archive/
+630ca5a20cf431ad6d4234fb0e36acaf2cdd9898.jpg
